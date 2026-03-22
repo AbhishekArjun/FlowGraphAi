@@ -1,0 +1,4 @@
+delivery_id,invoice_id,amount,issue_date,status
+DEL-2001,INV-3001,150.00,2026-03-02,Paid
+DEL-2002,INV-3002,299.99,2026-03-03,Unpaid
+DEL-2003,INV-3003,89.50,2026-03-06,Paid

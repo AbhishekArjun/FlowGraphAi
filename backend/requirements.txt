@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+sqlite3; sys_platform == "none"  # sqlite3 is built-in for python but some users add it, just in case, wait no it doesn't need to be in requirements.
+networkx
+google-generativeai
+pydantic
+python-dotenv
+groq
